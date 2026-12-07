@@ -1,0 +1,18 @@
+# Environments & secrets
+.env
+.venv/
+venv/
+
+# Local data & generated reports
+data/
+output/
+*.db
+
+# Python caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+dist/
+build/
