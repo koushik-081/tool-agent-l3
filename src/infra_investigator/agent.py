@@ -174,7 +174,7 @@ def run_investigation(
                 types.Part.from_function_response(name=call.name, response=payload)
             )
 
-        history.append(types.Content(role="tool", parts=response_parts))
+        history.append(types.Content(role="user", parts=response_parts))
 
     latency_ms = round((time.perf_counter() - start) * 1000, 2)
     return AgentResponse(
